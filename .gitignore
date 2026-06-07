@@ -1,0 +1,20 @@
+# Secrets
+config.py
+.env
+api-key.txt
+
+# AWS
+aws_certs/
+user access key/
+
+# Python
+__pycache__/
+*.pyc
+
+# Runtime data
+logs/
+dam_photos/
+
+# OS
+.DS_Store
+Thumbs.db

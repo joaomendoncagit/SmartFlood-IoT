@@ -1,0 +1,9 @@
+RPi.GPIO
+opencv-python
+paho-mqtt
+requests
+boto3
+streamlit
+pandas
+plotly
+openai
