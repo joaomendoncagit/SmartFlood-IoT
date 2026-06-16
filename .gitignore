@@ -18,3 +18,6 @@ dam_photos/
 # OS
 .DS_Store
 Thumbs.db
+
+# Personal notes
+notes.md
